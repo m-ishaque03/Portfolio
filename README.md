@@ -15,6 +15,7 @@ Personal portfolio website for Muhammad Ishaque, a frontend and full-stack JavaS
 - `style.css` contains the layout, responsive rules, colors, and visual styles.
 - `script.js` handles the custom cursor and GSAP loading/intro animation.
 - `profile.jpg` is the profile image used in the hero and About section.
+- `social-preview.png` is the 1200 × 630 Open Graph and Twitter sharing image.
 - `logo.png` is the favicon.
 - `robots.txt` allows crawling and references the production sitemap.
 - `sitemap.xml` contains the production portfolio URL.
